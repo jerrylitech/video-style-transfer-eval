@@ -22,7 +22,7 @@ the evaluation workflow and is not a benchmark of any model.
 ## Sample report
 
 A bilingual, print-ready report is published at
-**[0x0addc001.github.io/video-style-transfer-eval](https://0x0addc001.github.io/video-style-transfer-eval/)**.
+**[jerrylitech.github.io/video-style-transfer-eval](https://jerrylitech.github.io/video-style-transfer-eval/)**.
 It opens with the report ID, timestamp, evidence path and benchmark link, then
 shows the multi-method key-results matrix, evaluation configuration, metric
 configuration, quantitative tables and the qualitative (VLM) assessment, with

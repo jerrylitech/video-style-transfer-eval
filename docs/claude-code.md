@@ -15,7 +15,7 @@ macOS or Linux:
 
 ```bash
 mkdir -p "$HOME/.claude/skills"
-git clone https://github.com/0x0addc001/video-style-transfer-eval.git \
+git clone https://github.com/jerrylitech/video-style-transfer-eval.git \
   "$HOME/.claude/skills/video-style-transfer-eval"
 ```
 
@@ -24,7 +24,7 @@ Windows PowerShell:
 ```powershell
 $skillParent = Join-Path $env:USERPROFILE '.claude\skills'
 New-Item -ItemType Directory -Force -Path $skillParent | Out-Null
-git clone https://github.com/0x0addc001/video-style-transfer-eval.git `
+git clone https://github.com/jerrylitech/video-style-transfer-eval.git `
   (Join-Path $skillParent 'video-style-transfer-eval')
 ```
 
@@ -41,7 +41,7 @@ Run this from the project directory:
 
 ```bash
 mkdir -p .claude/skills
-git clone https://github.com/0x0addc001/video-style-transfer-eval.git \
+git clone https://github.com/jerrylitech/video-style-transfer-eval.git \
   .claude/skills/video-style-transfer-eval
 python -m pip install -r .claude/skills/video-style-transfer-eval/requirements.txt
 ```

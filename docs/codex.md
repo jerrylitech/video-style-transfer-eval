@@ -15,7 +15,7 @@ macOS or Linux:
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-git clone https://github.com/0x0addc001/video-style-transfer-eval.git \
+git clone https://github.com/jerrylitech/video-style-transfer-eval.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/video-style-transfer-eval"
 ```
 
@@ -24,7 +24,7 @@ Windows PowerShell:
 ```powershell
 $skillParent = Join-Path $env:USERPROFILE '.codex\skills'
 New-Item -ItemType Directory -Force -Path $skillParent | Out-Null
-git clone https://github.com/0x0addc001/video-style-transfer-eval.git `
+git clone https://github.com/jerrylitech/video-style-transfer-eval.git `
   (Join-Path $skillParent 'video-style-transfer-eval')
 ```
 

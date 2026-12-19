@@ -20,7 +20,7 @@ XeLaTeX 报告。
 ## 示例报告
 
 双语、可直接打印的报告发布在
-**[0x0addc001.github.io/video-style-transfer-eval](https://0x0addc001.github.io/video-style-transfer-eval/)**。
+**[jerrylitech.github.io/video-style-transfer-eval](https://jerrylitech.github.io/video-style-transfer-eval/)**。
 报告以报告 ID、时间、证据路径和基准链接开头，之后是多方法关键结果矩阵、
 评估配置、指标配置、定量结果与定性评估（VLM），附录提供可点击的指标定义卡。
 

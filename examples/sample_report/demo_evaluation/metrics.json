@@ -2090,7 +2090,7 @@
   "evidence_merge": {
     "files": [
       {
-        "path": "/Users/jerryli/Documents/GitHub/0x0addc001/video-style-transfer-eval/examples/sample_report/demo_evaluation/external_metrics_synthetic.json",
+        "path": "/Users/jerryli/Documents/GitHub/jerrylitech/video-style-transfer-eval/examples/sample_report/demo_evaluation/external_metrics_synthetic.json",
         "sha256": "c20bb2636575b37e0b53696843f6d752d9faf71c96db8e1529d45a2e7bae0a9c",
         "metric_implementation": {
           "name": "Synthetic CSD/VBench stand-in for the workflow demo",
